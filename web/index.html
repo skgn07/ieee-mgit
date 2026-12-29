@@ -12,24 +12,36 @@
 
 <body>
 
-    <header>
-        <div>
-            <a href="index.html" aria-label="IEEE Student Branch MGIT Home">
-                IEEE Student Branch MGIT
-            </a>
-        </div>
+<header>
+    <div class="brand">
+        <a href="index.html" aria-label="IEEE Student Branch MGIT Home">
+            IEEE Student Branch MGIT
+        </a>
+    </div>
 
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#societies">Societies</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#team">Our Team</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="main-nav"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#societies">Societies</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
     <main>
 
@@ -105,10 +117,10 @@
 
     <footer>
         <p>
-            &copy; 2026 IEEE Student Branch MGIT.
-            All rights reserved.
+            &copy; <span id="current-year">2026</span>
+            IEEE Student Branch MGIT. All rights reserved.
         </p>
     </footer>
-
+    <script src="js/script.js" defer></script>
 </body>
 </html>

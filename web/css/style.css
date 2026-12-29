@@ -75,7 +75,7 @@ header {
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
 }
 
-header > a {
+header .brand a {
     font-size: 1.15rem;
     font-weight: 700;
     letter-spacing: 0.3px;
@@ -134,7 +134,7 @@ main section p {
     color: var(--white);
 }
 
-#home h2 {
+#home h1 {
     max-width: 800px;
     margin-bottom: 20px;
     color: var(--white);
@@ -289,11 +289,97 @@ footer {
         min-height: 400px;
     }
 
-    #home h2 {
+    #home h1 {
         font-size: 2.35rem;
     }
 
     #societies ul {
         grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* =========================================
+   JAVASCRIPT-ENABLED INTERACTIONS
+   ========================================= */
+
+/* Navigation toggle button */
+
+.nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 5px 0;
+    background: var(--white);
+    transition: transform var(--transition),
+                opacity var(--transition);
+}
+
+.nav-toggle.active span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.active span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Active navigation link */
+
+nav a.is-active {
+    color: var(--cyan);
+    font-weight: 700;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 850px) {
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    header.nav-open nav {
+        display: block;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding-top: 10px;
+    }
+
+    header nav li {
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    header nav a {
+        display: block;
+        padding: 10px 5px;
     }
 }
