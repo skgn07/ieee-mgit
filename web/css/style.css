@@ -1,10 +1,7 @@
-
 /* =========================================
    IEEE STUDENT BRANCH MGIT
    Main Stylesheet
    ========================================= */
-
-/* 1. Design tokens */
 
 :root {
     --navy: #102a43;
@@ -17,13 +14,12 @@
     --text: #243b53;
     --muted: #627d98;
     --border: #d9e2ec;
-
     --shadow: 0 8px 28px rgba(16, 42, 67, 0.08);
     --radius: 12px;
     --transition: 0.25s ease;
 }
 
-/* 2. Global reset */
+/* Global styles */
 
 * {
     margin: 0;
@@ -48,34 +44,28 @@ a {
     text-decoration: none;
 }
 
-ul {
-    list-style-position: inside;
-}
-
 img {
-    max-width: 100%;
     display: block;
+    max-width: 100%;
 }
 
-/* 3. Header and navigation */
+/* Header and navigation */
 
 header {
     position: sticky;
     top: 0;
     z-index: 1000;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 24px;
-
     padding: 18px 7%;
     background: var(--navy-dark);
     color: var(--white);
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
 }
 
-header .brand a {
+.brand a {
     font-size: 1.15rem;
     font-weight: 700;
     letter-spacing: 0.3px;
@@ -89,17 +79,56 @@ nav ul {
 }
 
 nav a {
+    color: #d9e8f5;
     font-size: 0.92rem;
     font-weight: 500;
-    color: #d9e8f5;
     transition: color var(--transition);
 }
 
-nav a:hover {
+nav a:hover,
+nav a.is-active {
     color: var(--cyan);
 }
 
-/* 4. Main sections */
+nav a.is-active {
+    font-weight: 700;
+}
+
+/* Mobile navigation toggle */
+
+.nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 5px 0;
+    background: var(--white);
+    transition: transform var(--transition), opacity var(--transition);
+}
+
+.nav-toggle.active span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.active span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Main sections */
 
 main section {
     padding: 85px 10%;
@@ -118,7 +147,7 @@ main section p {
     color: var(--muted);
 }
 
-/* 5. Hero section */
+/* Hero section */
 
 #home {
     min-height: 470px;
@@ -126,11 +155,9 @@ main section p {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-
     background:
         radial-gradient(circle at 85% 20%, rgba(37, 194, 209, 0.18), transparent 30%),
         linear-gradient(120deg, var(--navy-dark), var(--navy));
-
     color: var(--white);
 }
 
@@ -149,7 +176,60 @@ main section p {
     font-size: 1.1rem;
 }
 
-/* 6. About section */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 650;
+    transition:
+        background var(--transition),
+        color var(--transition),
+        border-color var(--transition),
+        transform var(--transition);
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button-primary {
+    background: var(--cyan);
+    color: var(--navy-dark);
+}
+
+.button-primary:hover {
+    background: #65dce5;
+}
+
+.button-secondary {
+    border-color: rgba(255, 255, 255, 0.65);
+    color: var(--white);
+}
+
+.button-secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.button:focus-visible,
+nav a:focus-visible,
+.brand a:focus-visible,
+.nav-toggle:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 3px;
+}
+
+/* About section */
 
 #about {
     background: var(--white);
@@ -159,7 +239,7 @@ main section p {
     font-size: 1.05rem;
 }
 
-/* 7. Societies section */
+/* Societies section */
 
 #societies {
     background: var(--background);
@@ -181,10 +261,8 @@ main section p {
     border-left: 4px solid var(--blue);
     border-radius: var(--radius);
     box-shadow: var(--shadow);
-
     font-weight: 600;
-    transition: transform var(--transition),
-                border-color var(--transition);
+    transition: transform var(--transition), border-color var(--transition);
 }
 
 #societies li:hover {
@@ -192,33 +270,29 @@ main section p {
     border-left-color: var(--cyan);
 }
 
-/* 8. Events section */
+/* Events and team sections */
 
 #events {
     background: var(--white);
 }
 
-#events p {
+#events p,
+#team p {
     padding: 22px;
     background: var(--background);
     border: 1px solid var(--border);
     border-radius: var(--radius);
 }
-
-/* 9. Team section */
 
 #team {
     background: var(--background);
 }
 
 #team p {
-    padding: 22px;
     background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
 }
 
-/* 10. Contact section */
+/* Contact section */
 
 #contact {
     background: var(--navy);
@@ -233,7 +307,7 @@ main section p {
     color: #d9e8f5;
 }
 
-/* 11. Footer */
+/* Footer */
 
 footer {
     padding: 25px 7%;
@@ -243,115 +317,12 @@ footer {
     font-size: 0.9rem;
 }
 
-/* 12. Responsive layout */
+/* Responsive layout */
 
 @media (max-width: 850px) {
     header {
-        flex-direction: column;
-        gap: 12px;
+        flex-wrap: wrap;
         padding: 16px 5%;
-    }
-
-    nav ul {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 12px 20px;
-    }
-
-    main section {
-        padding: 65px 7%;
-    }
-}
-
-@media (max-width: 550px) {
-    header > a {
-        font-size: 1rem;
-        text-align: center;
-    }
-
-    nav ul {
-        gap: 10px 15px;
-    }
-
-    nav a {
-        font-size: 0.82rem;
-    }
-
-    main section {
-        padding: 55px 6%;
-    }
-
-    main section h2 {
-        font-size: 1.65rem;
-    }
-
-    #home {
-        min-height: 400px;
-    }
-
-    #home h1 {
-        font-size: 2.35rem;
-    }
-
-    #societies ul {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-
-/* =========================================
-   JAVASCRIPT-ENABLED INTERACTIONS
-   ========================================= */
-
-/* Navigation toggle button */
-
-.nav-toggle {
-    display: none;
-    width: 42px;
-    height: 42px;
-    padding: 9px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 8px;
-    background: transparent;
-    cursor: pointer;
-}
-
-.nav-toggle span {
-    display: block;
-    width: 100%;
-    height: 2px;
-    margin: 5px 0;
-    background: var(--white);
-    transition: transform var(--transition),
-                opacity var(--transition);
-}
-
-.nav-toggle.active span:first-child {
-    transform: translateY(7px) rotate(45deg);
-}
-
-.nav-toggle.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.nav-toggle.active span:last-child {
-    transform: translateY(-7px) rotate(-45deg);
-}
-
-/* Active navigation link */
-
-nav a.is-active {
-    color: var(--cyan);
-    font-weight: 700;
-}
-
-/* Mobile navigation */
-
-@media (max-width: 850px) {
-    header {
-        flex-direction: row;
-        flex-wrap: wrap;
     }
 
     .nav-toggle {
@@ -381,5 +352,55 @@ nav a.is-active {
     header nav a {
         display: block;
         padding: 10px 5px;
+    }
+
+    main section {
+        padding: 65px 7%;
+    }
+}
+
+@media (max-width: 550px) {
+    .brand a {
+        font-size: 1rem;
+    }
+
+    main section {
+        padding: 55px 6%;
+    }
+
+    main section h2 {
+        font-size: 1.65rem;
+    }
+
+    #home {
+        min-height: 400px;
+    }
+
+    #home h1 {
+        font-size: 2.35rem;
+    }
+
+    #societies ul {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
