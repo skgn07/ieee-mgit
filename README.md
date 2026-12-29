@@ -11,7 +11,7 @@
 [![Status](https://img.shields.io/badge/Project-In%20Development-0A7EA4?style=for-the-badge)](https://github.com/skgn07/ieee-mgit)
 [![Institution](https://img.shields.io/badge/Institution-MGIT-243B53?style=for-the-badge)](https://mgit.ac.in/)
 [![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/)
-[![License](https://img.shields.io/badge/License-Pending-lightgrey?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-2E8B57?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -180,7 +180,7 @@ For major changes, open an issue first to discuss the proposed implementation.
 
 ## License
 
-A project licence has not yet been selected. Until then, all rights are reserved by the respective copyright holder. See the [LICENSE](LICENSE) file for the current status.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
