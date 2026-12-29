@@ -1,37 +1,46 @@
-
 /* =========================================
    IEEE STUDENT BRANCH MGIT
    Main JavaScript
    ========================================= */
 
-// 1. Mobile navigation
-
 const navToggle = document.getElementById("nav-toggle");
 const mainNav = document.getElementById("main-nav");
 const header = document.querySelector("header");
+
+// Mobile navigation
+
+function closeNavigation() {
+    header.classList.remove("nav-open");
+    navToggle.classList.remove("active");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", "Open navigation");
+}
 
 navToggle.addEventListener("click", () => {
     const isOpen = header.classList.toggle("nav-open");
 
     navToggle.classList.toggle("active", isOpen);
-    navToggle.setAttribute("aria-expanded", isOpen);
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
 });
 
-// Close mobile navigation after selecting a link
+mainNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeNavigation);
+});
+
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && header.classList.contains("nav-open")) {
+        closeNavigation();
+        navToggle.focus();
+    }
+});
+
+// Highlight the active navigation link
 
 const navLinks = mainNav.querySelectorAll("a");
-
-navLinks.forEach((link) => {
-    link.addEventListener("click", () => {
-        header.classList.remove("nav-open");
-        navToggle.classList.remove("active");
-        navToggle.setAttribute("aria-expanded", "false");
-    });
-});
-
-
-// 2. Highlight the active navigation link
-
 const sections = document.querySelectorAll("main section");
 
 const observer = new IntersectionObserver(
@@ -55,13 +64,9 @@ const observer = new IntersectionObserver(
     }
 );
 
-sections.forEach((section) => {
-    observer.observe(section);
-});
+sections.forEach((section) => observer.observe(section));
 
+// Automatically update the footer year
 
-// 3. Automatically update the footer year
-
-const yearElement = document.getElementById("current-year");
-
-yearElement.textContent = new Date().getFullYear();
+document.getElementById("current-year").textContent =
+    new Date().getFullYear();
