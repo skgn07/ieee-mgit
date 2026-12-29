@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # IEEE STUDENT BRANCH MGIT
@@ -12,7 +11,7 @@
 [![Status](https://img.shields.io/badge/Project-In%20Development-0A7EA4?style=for-the-badge)](https://github.com/skgn07/ieee-mgit)
 [![Institution](https://img.shields.io/badge/Institution-MGIT-243B53?style=for-the-badge)](https://mgit.ac.in/)
 [![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/)
-[![License](https://img.shields.io/badge/License-MIT-2E8B57?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-Pending-lightgrey?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -60,26 +59,23 @@ The platform is planned around four interconnected areas:
 
 The project is being developed progressively, following the Web and Mobile Applications laboratory curriculum.
 
-<div align="center">
-
-| Layer | Technologies |
-| :--- | :--- |
-| Frontend | HTML5, CSS3, JavaScript |
-| UI Framework | Bootstrap |
-| Backend | Node.js, Express.js |
-| Database | SQLite |
-| Mobile Application | Flutter, Dart |
-| Version Control | Git, GitHub |
-| Development Environment | Visual Studio Code |
-
-</div>
+| Layer | Technologies | Status |
+| :--- | :--- | :--- |
+| Frontend | HTML5, CSS3, JavaScript | In progress |
+| UI Framework | Bootstrap | Planned |
+| Backend | Node.js, Express.js | Planned |
+| Database | SQLite | Planned |
+| Mobile Application | Flutter, Dart | Planned |
+| Version Control | Git, GitHub | In use |
+| Development Environment | Visual Studio Code | In use |
 
 ## Repository Structure
 
+The following is the planned target structure. Directories will appear in Git once they contain tracked files.
+
 ```text
 ieee-mgit/
-│
-├── web/                        # Web application
+├── web/
 │   ├── assets/
 │   │   ├── images/
 │   │   │   ├── logos/
@@ -87,13 +83,11 @@ ieee-mgit/
 │   │   │   ├── team/
 │   │   │   └── societies/
 │   │   └── icons/
-│   │
-│   ├── css/                    # Stylesheets
-│   ├── js/                     # Frontend JavaScript
-│   ├── pages/                  # Additional web pages
-│   └── index.html              # Main entry point
-│
-├── backend/                    # Server-side application
+│   ├── css/
+│   ├── js/
+│   ├── pages/
+│   └── index.html
+├── backend/
 │   ├── src/
 │   │   ├── config/
 │   │   ├── routes/
@@ -102,19 +96,15 @@ ieee-mgit/
 │   │   └── middleware/
 │   ├── data/
 │   └── database/
-│
 ├── mobile/
-│   └── flutter_app/            # Flutter application
-│
+│   └── flutter_app/
 ├── docs/
-│   ├── design/                 # Design documentation
-│   ├── api/                    # API documentation
-│   └── lab-record/             # Laboratory documentation
-│
-├── tests/                      # Project tests
+│   ├── design/
+│   ├── api/
+│   └── lab-record/
+├── tests/
 ├── .github/
-│   └── workflows/              # GitHub Actions
-│
+│   └── workflows/
 ├── README.md
 ├── .gitignore
 └── LICENSE
@@ -126,11 +116,10 @@ The project will be built in stages, with each stage introducing concepts and te
 
 - [x] Project conception and architecture planning
 - [x] Development environment setup
-- [x] Repository structure and Git initialisation
-- [x] Initial semantic HTML homepage
-- [x] GitHub repository setup and remote integration
-- [ ] Responsive styling with CSS
-- [ ] JavaScript functionality and DOM interaction
+- [x] Git repository initialisation and GitHub integration
+- [x] Semantic HTML homepage
+- [x] Initial CSS styling and responsive layout
+- [x] JavaScript interactions: mobile navigation, active section highlighting, and dynamic footer year
 - [ ] Multi-page website development
 - [ ] Bootstrap integration
 - [ ] Backend development using Node.js and Express
@@ -164,9 +153,7 @@ Open the project in Visual Studio Code:
 code .
 ```
 
-Open `web/index.html` using the Live Server extension to preview the current frontend in your browser.
-
-> **Note:** The current implementation is an initial static HTML frontend. Backend services, database functionality, and mobile application components will be introduced in subsequent development stages.
+Open `web/index.html` using the Live Server extension to preview the current static HTML, CSS, and JavaScript frontend in your browser. No backend server is required at this stage.
 
 ## Development Philosophy
 
@@ -193,7 +180,7 @@ For major changes, open an issue first to discuss the proposed implementation.
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+A project licence has not yet been selected. Until then, all rights are reserved by the respective copyright holder. See the [LICENSE](LICENSE) file for the current status.
 
 ---
 
