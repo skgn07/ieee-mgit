@@ -1,202 +1,212 @@
-\# IEEE Student Branch MGIT
 
+<div align="center">
 
+# IEEE STUDENT BRANCH MGIT
 
-A digital platform for the IEEE Student Branch at Mahatma Gandhi Institute of Technology (MGIT), Hyderabad.
+### The Digital Hub for IEEE MGIT
 
+*A unified digital platform connecting student communities, technical societies, events, and innovation at Mahatma Gandhi Institute of Technology.*
 
+<br/>
 
-\## Overview
+[![Status](https://img.shields.io/badge/Project-In%20Development-0A7EA4?style=for-the-badge)](https://github.com/skgn07/ieee-mgit)
+[![Institution](https://img.shields.io/badge/Institution-MGIT-243B53?style=for-the-badge)](https://mgit.ac.in/)
+[![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/)
+[![License](https://img.shields.io/badge/License-MIT-2E8B57?style=for-the-badge)](LICENSE)
 
+<br/>
 
+**[Explore Repository](https://github.com/skgn07/ieee-mgit)**
+&nbsp; · &nbsp;
+**[Report an Issue](https://github.com/skgn07/ieee-mgit/issues)**
 
-The IEEE Student Branch MGIT platform aims to provide a centralised digital presence for the student branch, its technical societies, affinity groups, activities and events.
+</div>
 
+---
 
+## Overview
 
-The project is being developed as part of the Web and Mobile Applications laboratory, progressively incorporating frontend development, backend services, database integration and mobile application development.
+The **IEEE Student Branch MGIT Digital Platform** is a long-term web and mobile application initiative aimed at establishing a centralised online presence for the IEEE Student Branch at Mahatma Gandhi Institute of Technology, Hyderabad.
 
+The platform is envisioned as a common digital space for the branch, its technical societies, affinity groups, members, and activities.
 
+Rather than functioning as a conventional static website, the project is being developed with a scalable, modular architecture that can evolve into a comprehensive student community management platform.
 
-\## Objectives
+## Vision
 
+> One branch. Multiple communities. A unified digital experience.
 
+The platform aims to:
 
-\- Establish a professional online presence for IEEE Student Branch MGIT.
+- Establish a consistent digital identity for IEEE Student Branch MGIT.
+- Bring technical societies and affinity groups under one platform.
+- Provide a central space for events, announcements, and activities.
+- Maintain accessible information about student leadership and committees.
+- Support future membership and event-management workflows.
+- Build a foundation that successive student committees can maintain and extend.
 
-\- Provide information about the student branch, its leadership and affiliated societies.
+## Platform Architecture
 
-\- Showcase technical events, workshops, conferences and other activities.
+The platform is planned around four interconnected areas:
 
-\- Make event information and participation opportunities accessible to students.
+| Module | Scope |
+| :--- | :--- |
+| **Student Branch** | Branch overview, leadership, announcements, and membership information. |
+| **Technical Societies** | Individual society profiles, activities, leadership, and events. |
+| **Affinity Groups** | Dedicated spaces for affinity groups and their initiatives. |
+| **Events & Community** | Event listings, registrations, updates, and historical activities. |
 
-\- Develop a foundation for future member registration and event management.
+## Technology Stack
 
-\- Provide a consistent backend that can eventually serve both the website and mobile application.
+The project is being developed progressively, following the Web and Mobile Applications laboratory curriculum.
 
+<div align="center">
 
-
-\## Technology Stack
-
-
-
-| Component | Technologies |
-
-|---|---|
-
+| Layer | Technologies |
+| :--- | :--- |
 | Frontend | HTML5, CSS3, JavaScript |
-
-| Responsive UI | Bootstrap |
-
+| UI Framework | Bootstrap |
 | Backend | Node.js, Express.js |
-
 | Database | SQLite |
-
-| Mobile | Flutter, Dart |
-
+| Mobile Application | Flutter, Dart |
 | Version Control | Git, GitHub |
+| Development Environment | Visual Studio Code |
 
-| Static Deployment | GitHub Pages |
+</div>
 
-
-
-Technologies will be introduced progressively in accordance with the laboratory syllabus.
-
-
-
-\## Project Structure
-
-
+## Repository Structure
 
 ```text
-
 ieee-mgit/
-
-├── web/
-
+│
+├── web/                        # Web application
 │   ├── assets/
-
-│   │   ├── icons/
-
-│   │   └── images/
-
-│   │       ├── events/
-
-│   │       ├── logos/
-
-│   │       ├── societies/
-
-│   │       └── team/
-
-│   ├── css/
-
-│   ├── js/
-
-│   └── pages/
-
-├── backend/
-
+│   │   ├── images/
+│   │   │   ├── logos/
+│   │   │   ├── events/
+│   │   │   ├── team/
+│   │   │   └── societies/
+│   │   └── icons/
+│   │
+│   ├── css/                    # Stylesheets
+│   ├── js/                     # Frontend JavaScript
+│   ├── pages/                  # Additional web pages
+│   └── index.html              # Main entry point
+│
+├── backend/                    # Server-side application
+│   ├── src/
+│   │   ├── config/
+│   │   ├── routes/
+│   │   ├── controllers/
+│   │   ├── services/
+│   │   └── middleware/
 │   ├── data/
-
-│   ├── database/
-
-│   └── src/
-
-│       ├── config/
-
-│       ├── controllers/
-
-│       ├── middleware/
-
-│       ├── routes/
-
-│       └── services/
-
+│   └── database/
+│
 ├── mobile/
-
-│   └── flutter\_app/
-
+│   └── flutter_app/            # Flutter application
+│
 ├── docs/
-
-│   ├── api/
-
-│   ├── design/
-
-│   └── lab-record/
-
-├── tests/
-
+│   ├── design/                 # Design documentation
+│   ├── api/                    # API documentation
+│   └── lab-record/             # Laboratory documentation
+│
+├── tests/                      # Project tests
 ├── .github/
-
+│   └── workflows/              # GitHub Actions
+│
+├── README.md
 ├── .gitignore
-
-├── LICENSE
-
-└── README.md
-
+└── LICENSE
 ```
 
+## Development Roadmap
 
+The project will be built in stages, with each stage introducing concepts and technologies as they are covered in the laboratory curriculum.
 
-\## Development Roadmap
+- [x] Project conception and architecture planning
+- [x] Development environment setup
+- [x] Repository structure and Git initialisation
+- [x] Initial semantic HTML homepage
+- [x] GitHub repository setup and remote integration
+- [ ] Responsive styling with CSS
+- [ ] JavaScript functionality and DOM interaction
+- [ ] Multi-page website development
+- [ ] Bootstrap integration
+- [ ] Backend development using Node.js and Express
+- [ ] Database integration using SQLite
+- [ ] Flutter mobile application
+- [ ] API integration between web, backend, and mobile
+- [ ] Testing, refinement, and deployment
 
+## Getting Started
 
+### Prerequisites
 
-1\. Web architecture and development environment.
+Ensure the following tools are installed:
 
-2\. HTML structure and static website development.
+- [Git](https://git-scm.com/)
+- [Node.js](https://nodejs.org/)
+- [Visual Studio Code](https://code.visualstudio.com/)
 
-3\. CSS styling, layouts and visual design.
+### Clone the Repository
 
-4\. JavaScript and DOM manipulation.
+```bash
+git clone git@github.com:skgn07/ieee-mgit.git
+cd ieee-mgit
+```
 
-5\. Multi-page website development.
+### Run the Current Website
 
-6\. Responsive design using Bootstrap.
+Open the project in Visual Studio Code:
 
-7\. GitHub version control and static deployment.
+```bash
+code .
+```
 
-8\. Node.js backend development.
+Open `web/index.html` using the Live Server extension to preview the current frontend in your browser.
 
-9\. Database integration and data persistence.
+> **Note:** The current implementation is an initial static HTML frontend. Backend services, database functionality, and mobile application components will be introduced in subsequent development stages.
 
-10\. Flutter application fundamentals.
+## Development Philosophy
 
-11\. Mobile application interactivity and event management.
+The project follows a few guiding principles:
 
-12\. Backend and mobile application integration.
+- **Modularity:** Keep components and application responsibilities organised.
+- **Scalability:** Design the architecture to accommodate future societies, committees, and features.
+- **Maintainability:** Make the codebase understandable and manageable for future student teams.
+- **Authenticity:** Represent the IEEE Student Branch MGIT and its activities accurately.
+- **Progressive Development:** Build and integrate technologies incrementally.
 
-13\. System integration, testing and final deployment.
+## Contributing
 
+Contributions, suggestions, and improvements are welcome.
 
+For proposed changes:
 
-\## Deployment
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement and test your changes.
+4. Submit a pull request with a clear description.
 
+For major changes, open an issue first to discuss the proposed implementation.
 
+## License
 
-The static frontend can be deployed through GitHub Pages.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
+---
 
+<div align="center">
 
-Backend functionality requires a separate Node.js runtime. During development, the integrated application can be run locally, with the frontend and mobile application communicating with the backend through APIs.
+### IEEE Student Branch MGIT
 
+**Mahatma Gandhi Institute of Technology · Hyderabad, India**
 
+*Connecting technology, people, and possibilities.*
 
-\## Project Status
+<br/>
 
+[GitHub Repository](https://github.com/skgn07/ieee-mgit)
 
-
-\*\*Initial development and environment setup.\*\*
-
-
-
-The application will be developed incrementally, with features and documentation added as the project progresses.
-
-
-
-\## License
-
-
-
-See \[LICENSE](LICENSE) for licensing information.
-
+</div>
