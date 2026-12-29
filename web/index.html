@@ -1,65 +1,71 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Official digital platform of IEEE Student Branch MGIT, Hyderabad. Explore our technical societies, events, initiatives and community.">
+    <meta
+        name="description"
+        content="Official digital platform of IEEE Student Branch MGIT, Hyderabad. Explore our technical societies, events, initiatives and community."
+    >
+    <meta name="theme-color" content="#0b1f33">
 
     <title>IEEE Student Branch MGIT</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-
 <body>
+    <header>
+        <div class="brand">
+            <a href="index.html" aria-label="IEEE Student Branch MGIT home">
+                IEEE Student Branch MGIT
+            </a>
+        </div>
 
-<header>
-    <div class="brand">
-        <a href="index.html" aria-label="IEEE Student Branch MGIT Home">
-            IEEE Student Branch MGIT
-        </a>
-    </div>
+        <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="main-nav"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <button
-        class="nav-toggle"
-        id="nav-toggle"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-        aria-controls="main-nav"
-    >
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
-    <nav id="main-nav" aria-label="Main navigation">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#societies">Societies</a></li>
-            <li><a href="#events">Events</a></li>
-            <li><a href="#team">Our Team</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+        <nav id="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#societies">Societies</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-
         <section id="home">
             <h1>IEEE Student Branch MGIT</h1>
-
             <p>
-                Connecting minds, advancing technology and
-                empowering the next generation of engineers.
+                Connecting minds, advancing technology and empowering
+                the next generation of engineers.
             </p>
 
-            <a href="#about">Discover Our Branch</a>
-            <a href="#events">Explore Events</a>
+            <div class="hero-actions">
+                <a class="button button-primary" href="#about">
+                    Discover Our Branch
+                </a>
+                <a class="button button-secondary" href="#events">
+                    Explore Events
+                </a>
+            </div>
         </section>
 
         <section id="about">
             <h2>About IEEE MGIT</h2>
-
             <p>
                 IEEE Student Branch MGIT is a student-led technical
                 community at Mahatma Gandhi Institute of Technology,
@@ -70,7 +76,6 @@
 
         <section id="societies">
             <h2>Our Technical Communities</h2>
-
             <p>
                 Explore the technical societies and affinity groups
                 operating under IEEE Student Branch MGIT.
@@ -88,7 +93,6 @@
 
         <section id="events">
             <h2>Events and Activities</h2>
-
             <p>
                 Discover our technical sessions, workshops,
                 conferences and student initiatives.
@@ -97,7 +101,6 @@
 
         <section id="team">
             <h2>Our Team</h2>
-
             <p>
                 Meet the student leadership and faculty members
                 contributing to IEEE Student Branch MGIT.
@@ -106,13 +109,11 @@
 
         <section id="contact">
             <h2>Get Involved</h2>
-
             <p>
                 Interested in becoming part of our technical community?
                 Connect with IEEE Student Branch MGIT.
             </p>
         </section>
-
     </main>
 
     <footer>
@@ -121,6 +122,5 @@
             IEEE Student Branch MGIT. All rights reserved.
         </p>
     </footer>
-    <script src="js/script.js" defer></script>
 </body>
 </html>
